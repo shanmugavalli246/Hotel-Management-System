@@ -1,0 +1,4 @@
+101|Single|1800
+104|Double|1800
+110|Single|2600
+207|Deluxe|4200
